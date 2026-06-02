@@ -1,0 +1,18 @@
+mcp:
+  filesystem:
+    invoices_path: data/invoices
+    orders_path: data/orders
+    documents_path: data/documents
+  tavily:
+    max_results: 3
+    search_depth: basic
+
+agents:
+  supervisor:
+    max_retries: 3
+  extraction:
+    confidence_threshold: 0.7
+  validation:
+    stock_threshold: 0
+  voice:
+    enabled: true

@@ -1,0 +1,42 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+venv/
+.env/
+.env
+.venv/
+env/
+ENV/
+env.bak/
+
+# Local configuration
+.vscode/
+.idea/
+
+# Build and packaging
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Generated data and embeddings storage
+data/embeddings/
+data/invoices/
+data/orders/
+data/documents/
+data/*.png
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

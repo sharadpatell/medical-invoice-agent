@@ -1,0 +1,39 @@
+# Core
+langchain
+langchain-community
+langchain-ollama
+langgraph
+
+# MCP
+mcp
+langchain-mcp-adapters
+
+# Document Processing
+pypdf
+pillow
+pytesseract
+pandas
+openpyxl
+fpdf2
+
+# Vector DB
+chromadb
+
+# Web Search
+tavily-python
+
+# Voice
+pyttsx3
+
+# Observability
+langsmith
+
+# UI
+streamlit
+
+# Utilities
+python-dotenv
+pydantic
+requests
+pyyaml
+sentence-transformers
